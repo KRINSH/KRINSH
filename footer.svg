@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 90" width="900" height="90" role="img" aria-label="Happy New Year 2027">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 90" width="900" height="90" role="img" aria-label="keep building">
 <style>.m{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono","DejaVu Sans Mono",monospace;white-space:pre}.f{font-size:14px;fill:#dcdcdc;animation:fl linear infinite;opacity:0}@keyframes fl{0%{opacity:0;transform:translateY(-10px)}10%{opacity:.9}90%{opacity:.9}100%{opacity:0;transform:translateY(80px)}}.cur{animation:cur 1s steps(1) infinite}@keyframes cur{50%{opacity:0}}</style>
 <rect width="900" height="90" rx="8" fill="#000"/>
 <text class="m f" x="408" y="10" style="animation-duration:6.8s;animation-delay:-6.3s">,</text>
@@ -47,5 +47,5 @@
 <text class="m f" x="434" y="10" style="animation-duration:7.7s;animation-delay:-2.4s">*</text>
 <text class="m f" x="76" y="10" style="animation-duration:6.7s;animation-delay:-5.0s">.</text>
 <text class="m f" x="708" y="10" style="animation-duration:8.6s;animation-delay:-3.0s">,</text>
-<text class="m" x="450.0" y="58" text-anchor="middle" font-size="15" fill="#f2f2f2">exit 0  # Happy New Year 2027. З Новим роком!<tspan class="cur"> _</tspan></text>
+<text class="m" x="450.0" y="58" text-anchor="middle" font-size="15" fill="#f2f2f2">exit 0  # keep building<tspan class="cur"> _</tspan></text>
 </svg>
