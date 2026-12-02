@@ -1,20 +1,7 @@
-<img src="https://raw.githubusercontent.com/KRINSH/KRINSH/main/banner.svg" alt="Happy New Year 2027" width="100%"/>
+<img src="https://raw.githubusercontent.com/KRINSH/KRINSH/main/banner.svg" alt="OLEH. Happy New Year 2027" width="100%"/>
 
-```js
-const oleh = {
-  role:  "self-taught developer",
-  from:  "Ukraine",
-  stack: ["JavaScript", "HTML", "CSS", "Python", "Swift", "Git"],
-  now:   "starting 2027 with a clean slate",
-  next:  "new projects are on the way",
-};
-```
+<img src="https://raw.githubusercontent.com/KRINSH/KRINSH/main/about.svg" alt="about.md: self-taught developer from Ukraine. Stack: JavaScript, HTML, CSS, Python, Swift, Git" width="100%"/>
 
-```bash
-$ git log --oneline
-a1b2c3d  Happy New Year 2027
-e4f5a6b  Clean up the old stuff
-c7d8e9f  Keep learning by building
-```
+<img src="https://raw.githubusercontent.com/KRINSH/KRINSH/main/log.svg" alt="git log: Happy New Year 2027" width="100%"/>
 
-<sub>Wake up, Oleh. З Новим роком!</sub>
+<img src="https://raw.githubusercontent.com/KRINSH/KRINSH/main/footer.svg" alt="Happy New Year 2027. З Новим роком!" width="100%"/>

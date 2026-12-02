@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 212" width="900" height="212" role="img" aria-label="git log --oneline">
+<style>.m{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono","DejaVu Sans Mono",monospace;white-space:pre}@keyframes ty0{0%,3.0%{width:0}19.0%,94%{width:276px}98%,100%{width:0}}.ty0{animation:ty0 14.0s steps(28,end) infinite}@keyframes ty1{0%,23.0%{width:0}39.0%,94%{width:305px}98%,100%{width:0}}.ty1{animation:ty1 14.0s steps(31,end) infinite}@keyframes ty2{0%,43.0%{width:0}59.0%,94%{width:333px}98%,100%{width:0}}.ty2{animation:ty2 14.0s steps(34,end) infinite}@keyframes ty3{0%,63.0%{width:0}79.0%,94%{width:199px}98%,100%{width:0}}.ty3{animation:ty3 14.0s steps(20,end) infinite}.cur{animation:cur 1s steps(1) infinite}@keyframes cur{50%{opacity:0}}</style>
+<rect width="900" height="212" rx="8" fill="#000"/>
+<rect x="20" y="20" width="860" height="172" rx="4" fill="none" stroke="#5a5a5a" stroke-dasharray="2 4"/>
+<text class="m" x="44" y="30" font-size="14" fill="#f2f2f2" stroke="#000" stroke-width="10" paint-order="stroke">[ git log --oneline ]</text>
+<clipPath id="c0"><rect class="ty0" x="54" y="72" width="0" height="26"/></clipPath>
+<text class="m" x="56" y="90" font-size="16" clip-path="url(#c0)" xml:space="preserve"><tspan fill="#8b8b8b">a1b2c3d  </tspan><tspan fill="#f2f2f2">Happy New Year 2027</tspan></text>
+<clipPath id="c1"><rect class="ty1" x="54" y="100" width="0" height="26"/></clipPath>
+<text class="m" x="56" y="118" font-size="16" clip-path="url(#c1)" xml:space="preserve"><tspan fill="#8b8b8b">e4f5a6b  </tspan><tspan fill="#f2f2f2">Clean up the old stuff</tspan></text>
+<clipPath id="c2"><rect class="ty2" x="54" y="128" width="0" height="26"/></clipPath>
+<text class="m" x="56" y="146" font-size="16" clip-path="url(#c2)" xml:space="preserve"><tspan fill="#8b8b8b">c7d8e9f  </tspan><tspan fill="#f2f2f2">Keep learning by building</tspan></text>
+<clipPath id="c3"><rect class="ty3" x="54" y="156" width="0" height="26"/></clipPath>
+<text class="m" x="56" y="174" font-size="16" clip-path="url(#c3)" xml:space="preserve"><tspan fill="#8b8b8b">9a8b7c6  </tspan><tspan fill="#f2f2f2">Start fresh</tspan></text>
+</svg>
