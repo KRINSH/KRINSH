@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/KRINSH/KRINSH/main/banner.webp?v=4" alt="OLEH. My idol: a rotating ASCII Globox from Rayman 3" width="100%"/>
+<img src="https://raw.githubusercontent.com/KRINSH/f55e63dc3fe067bb1a07776794ada1152a22d609/banner.webp" alt="OLEH. My idol: a rotating ASCII Globox from Rayman 3" width="100%"/>
 
 <img src="https://raw.githubusercontent.com/KRINSH/KRINSH/main/about.svg" alt="about.md: self-taught developer. Stack: JavaScript, HTML, CSS, Python, Swift, Git" width="100%"/>
 
