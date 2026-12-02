@@ -1,7 +1,7 @@
-<img src="https://raw.githubusercontent.com/KRINSH/KRINSH/2a0b73b8fbe02d31de23fb3fa1787d0c7eff37bf/banner.webp" alt="Глобокс из Rayman 3 вращается и кивает, ASCII-анимация на фоне звёздного неба" width="100%"/>
+<img src="https://raw.githubusercontent.com/KRINSH/KRINSH/32099548f68bd8ed2317f99594ab9654e223ac82/banner.webp" alt="Globox from Rayman 3 rotating and nodding, ASCII animation over a starry sky" width="100%"/>
 
-<img src="https://raw.githubusercontent.com/KRINSH/KRINSH/2a0b73b8fbe02d31de23fb3fa1787d0c7eff37bf/about.svg" alt="Обо мне: разработчик-самоучка. Стек: JavaScript, HTML, CSS, Python, Swift, Git" width="100%"/>
+<img src="https://raw.githubusercontent.com/KRINSH/KRINSH/32099548f68bd8ed2317f99594ab9654e223ac82/about.svg" alt="About: self-taught developer. Stack: JavaScript, HTML, CSS, Python, Swift, Git" width="100%"/>
 
-<img src="https://raw.githubusercontent.com/KRINSH/KRINSH/2a0b73b8fbe02d31de23fb3fa1787d0c7eff37bf/footer.svg" alt="продолжаю создавать" width="100%"/>
+<img src="https://raw.githubusercontent.com/KRINSH/KRINSH/32099548f68bd8ed2317f99594ab9654e223ac82/footer.svg" alt="keep building" width="100%"/>
 
-<p align="center"><sub>Модель Глобокса из Rayman 3: Hoodlum Havoc, извлечена автором U2B с помощью Raymap (форум RaymanPC), отрисована в ASCII. Rayman и Globox — персонажи Ubisoft.</sub></p>
+<p align="center"><sub>Globox model from Rayman 3: Hoodlum Havoc, extracted by U2B with Raymap (RaymanPC forum), rendered to ASCII. Rayman and Globox are characters of Ubisoft.</sub></p>
