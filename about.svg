@@ -1,22 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 262" width="720" height="262" role="img" aria-label="About: self-taught developer. Stack: JavaScript, HTML, CSS, Python, Swift, Git">
-<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1c2a"/><stop offset="1" stop-color="#07121c"/></linearGradient></defs>
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000000"/><stop offset="1" stop-color="#03080c"/></linearGradient></defs>
 <style>text{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;white-space:pre}.cur{animation:cur 1s steps(1) infinite}@keyframes cur{50%{opacity:0}}.chip{animation:chip .9s ease both}@keyframes chip{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}@keyframes ty0{0%,4%{width:0}20%,95%{width:263px}99%,100%{width:0}}.ty0{animation:ty0 12.0s steps(28,end) infinite}@keyframes ty1{0%,24%{width:0}40%,95%{width:381px}99%,100%{width:0}}.ty1{animation:ty1 12.0s steps(41,end) infinite}@keyframes ty2{0%,44%{width:0}60%,95%{width:317px}99%,100%{width:0}}.ty2{animation:ty2 12.0s steps(34,end) infinite}</style>
-<rect x=".5" y=".5" width="719" height="261" rx="16" fill="url(#g)" stroke="#1c4254"/>
+<rect x=".5" y=".5" width="719" height="261" rx="16" fill="url(#g)" stroke="#1b2b35"/>
 <circle cx="30" cy="28" r="5" fill="#e0344a" opacity=".85"/>
 <circle cx="48" cy="28" r="5" fill="#e9c46a" opacity=".85"/>
 <circle cx="66" cy="28" r="5" fill="#35b3c4" opacity=".85"/>
-<text x="360.0" y="32" text-anchor="middle" font-size="12" fill="#6f9aa6">about.md</text>
-<line x1="20" y1="48" x2="700" y2="48" stroke="#1c4254"/>
+<line x1="20" y1="48" x2="700" y2="48" stroke="#1b2b35"/>
 <clipPath id="c0"><rect class="ty0" x="30" y="66" width="0" height="26"/></clipPath>
 <text x="34" y="84" font-size="15" clip-path="url(#c0)" xml:space="preserve"><tspan fill="#35b3c4">role</tspan><tspan fill="#6f9aa6"> : </tspan><tspan fill="#efe7c2">self-taught developer</tspan></text>
 <clipPath id="c1"><rect class="ty1" x="30" y="94" width="0" height="26"/></clipPath>
 <text x="34" y="112" font-size="15" clip-path="url(#c1)" xml:space="preserve"><tspan fill="#35b3c4">now </tspan><tspan fill="#6f9aa6"> : </tspan><tspan fill="#efe7c2">building new things, one at a time</tspan></text>
 <clipPath id="c2"><rect class="ty2" x="30" y="122" width="0" height="26"/></clipPath>
 <text x="34" y="140" font-size="15" clip-path="url(#c2)" xml:space="preserve"><tspan fill="#35b3c4">next</tspan><tspan fill="#6f9aa6"> : </tspan><tspan fill="#efe7c2">new projects are on the way</tspan></text>
-<g class="chip" style="animation-delay:0.00s"><rect x="34" y="190" width="112" height="30" rx="15" fill="#0e2a3a" stroke="#35b3c4" stroke-opacity=".55"/><text x="90" y="210" text-anchor="middle" font-size="13" fill="#efe7c2">JavaScript</text></g>
-<g class="chip" style="animation-delay:0.15s"><rect x="156.0" y="190" width="60" height="30" rx="15" fill="#0e2a3a" stroke="#35b3c4" stroke-opacity=".55"/><text x="186" y="210" text-anchor="middle" font-size="13" fill="#efe7c2">HTML</text></g>
-<g class="chip" style="animation-delay:0.30s"><rect x="226.4" y="190" width="52" height="30" rx="15" fill="#0e2a3a" stroke="#35b3c4" stroke-opacity=".55"/><text x="252" y="210" text-anchor="middle" font-size="13" fill="#efe7c2">CSS</text></g>
-<g class="chip" style="animation-delay:0.45s"><rect x="288.2" y="190" width="78" height="30" rx="15" fill="#0e2a3a" stroke="#35b3c4" stroke-opacity=".55"/><text x="327" y="210" text-anchor="middle" font-size="13" fill="#efe7c2">Python</text></g>
-<g class="chip" style="animation-delay:0.60s"><rect x="375.79999999999995" y="190" width="69" height="30" rx="15" fill="#0e2a3a" stroke="#35b3c4" stroke-opacity=".55"/><text x="410" y="210" text-anchor="middle" font-size="13" fill="#efe7c2">Swift</text></g>
-<g class="chip" style="animation-delay:0.75s"><rect x="454.79999999999995" y="190" width="52" height="30" rx="15" fill="#0e2a3a" stroke="#35b3c4" stroke-opacity=".55"/><text x="481" y="210" text-anchor="middle" font-size="13" fill="#efe7c2">Git</text></g>
+<g class="chip" style="animation-delay:0.00s"><rect x="34" y="190" width="112" height="30" rx="15" fill="#06141c" stroke="#35b3c4" stroke-opacity=".55"/><text x="90" y="210" text-anchor="middle" font-size="13" fill="#efe7c2">JavaScript</text></g>
+<g class="chip" style="animation-delay:0.15s"><rect x="156.0" y="190" width="60" height="30" rx="15" fill="#06141c" stroke="#35b3c4" stroke-opacity=".55"/><text x="186" y="210" text-anchor="middle" font-size="13" fill="#efe7c2">HTML</text></g>
+<g class="chip" style="animation-delay:0.30s"><rect x="226.4" y="190" width="52" height="30" rx="15" fill="#06141c" stroke="#35b3c4" stroke-opacity=".55"/><text x="252" y="210" text-anchor="middle" font-size="13" fill="#efe7c2">CSS</text></g>
+<g class="chip" style="animation-delay:0.45s"><rect x="288.2" y="190" width="78" height="30" rx="15" fill="#06141c" stroke="#35b3c4" stroke-opacity=".55"/><text x="327" y="210" text-anchor="middle" font-size="13" fill="#efe7c2">Python</text></g>
+<g class="chip" style="animation-delay:0.60s"><rect x="375.79999999999995" y="190" width="69" height="30" rx="15" fill="#06141c" stroke="#35b3c4" stroke-opacity=".55"/><text x="410" y="210" text-anchor="middle" font-size="13" fill="#efe7c2">Swift</text></g>
+<g class="chip" style="animation-delay:0.75s"><rect x="454.79999999999995" y="190" width="52" height="30" rx="15" fill="#06141c" stroke="#35b3c4" stroke-opacity=".55"/><text x="481" y="210" text-anchor="middle" font-size="13" fill="#efe7c2">Git</text></g>
 </svg>
